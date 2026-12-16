@@ -10,6 +10,7 @@ Uso:
     python scot_cotacoes.py --paginas boi-gordo reposicao
     python scot_cotacoes.py --html testes/html --sem-gravar   # testa com páginas salvas
     python scot_cotacoes.py --sem-excel      # só o CSV (usado no GitHub Actions)
+    python scot_cotacoes.py --salvar-html html  # guarda o HTML baixado (relido com --html)
 
 Arquivos gerados (na pasta deste script):
     scot_cotacoes.xlsx           planilha com uma aba por grupo (refeita a cada execução)
@@ -31,6 +32,10 @@ Regras:
     - No Mercado futuro, a data é a do último ajuste da tabela (a Scot publica no
       dia D os ajustes da B3 de D-2 e D-1). No Leite, a data é o 1º dia do mês do
       pagamento (a cotação é mensal).
+    - O Indicador do boi gordo traz a coluna "Ontem" (valor da publicação anterior).
+      Se essa data não tem o indicador gravado (a leitura falhou naquele dia), ele é
+      gravado a partir dessa coluna, com Origem = "Coleta própria (coluna Ontem)", sem
+      Variação nem Tendência. Ver indicador_dia_anterior().
 
 Requer Python 3.10+ com lxml e openpyxl.
 """
@@ -152,6 +157,12 @@ CAMPOS_CSV = ['data', 'grupo', 'categoria', 'produto', 'uf', 'praca', 'indicador
 COLUNAS_CSV = ['Data', 'Grupo', 'Categoria', 'Produto', 'UF', 'Praça', 'Indicador',
                'Unidade', 'Valor', 'Tendência', 'Coletado em', 'Origem']
 ORIGEM_PROPRIA = 'Coleta própria'
+ORIGEM_ONTEM = 'Coleta própria (coluna Ontem)'
+# Tabelas que a Scot publica a cada dia útil: uma data delas prova que houve publicação.
+# O Mercado futuro fica fora (segue o pregão da B3, que abre em dias sem publicação da
+# Scot, como 31/12), e o Leite também (data mensal).
+GRUPOS_DIARIOS = {'Boi gordo', 'Vaca gorda', 'Novilha gorda', 'Reposição', 'Milho', 'Soja',
+                  'Atacado', 'Equivalentes'}
 DESCRICAO_COLUNAS = [
     'Data da cotação publicada pela Scot (no Leite, 1º dia do mês do pagamento)',
     'Tabela da Scot de onde a linha veio',
@@ -853,9 +864,42 @@ def grupos_atrasados(linhas: list[dict]) -> list[str]:
     return atrasados
 
 
-def coletar(pagina: str, pasta_html: Path | None) -> list[dict]:
+def indicador_dia_anterior(registros: list[dict], controle: dict) -> list[dict]:
+    """Indicador da publicação anterior, tirado da coluna "Ontem" (= Indicador - Variação),
+    se essa data ainda não tem o indicador gravado. Ex.: a leitura falhou de 03/12 a
+    14/12/2026 por mudança no site; a página de 15/12 ainda trazia o valor de 14/12.
+
+    A data anterior é a última data < a do indicador em que alguma tabela diária da Scot
+    (GRUPOS_DIARIOS) foi gravada, no máximo 4 dias antes (fim de semana com feriado na
+    segunda). Sem essa prova de publicação não grava nada: a coluna "Ontem" não diz a data.
+    Conferido em 27 datas de out a dez/2026: igual ao valor gravado no dia anterior, a não
+    ser quando a Scot revisou o valor depois da coleta (o "Ontem" já traz o revisado)."""
+    indicadores = [r for r in registros if r['indicador'] == 'Indicador']
+    if not indicadores:
+        return []
+    data = indicadores[0]['data']
+    datas = [d for d, grupos in controle.items() if d < data and GRUPOS_DIARIOS & set(grupos)]
+    if not datas:
+        return []
+    anterior = max(datas)
+    if (dt.date.fromisoformat(data) - dt.date.fromisoformat(anterior)).days > 4:
+        return []
+    if 'Indicador do boi gordo' in controle.get(anterior, {}):
+        return []
+    variacao = {(r['praca'], r['unidade']): r['valor'] for r in registros if r['indicador'] == 'Variação'}
+    return [{**r, 'data': anterior, 'valor': round(r['valor'] - variacao[(r['praca'], r['unidade'])], 2),
+             'tendencia': '', 'origem': ORIGEM_ONTEM}
+            for r in indicadores if (r['praca'], r['unidade']) in variacao]
+
+
+def coletar(pagina: str, pasta_html: Path | None, salvar_html: Path | None = None) -> list[dict]:
     html = ((pasta_html / f'{pagina}.html').read_text(encoding='utf-8') if pasta_html
             else baixar(pagina))
+    if salvar_html:
+        # Guardado antes da leitura: se o leitor falhar, a página pode ser relida depois
+        # (com --html) quando ele for corrigido, mesmo que o site já mostre outro dia.
+        salvar_html.mkdir(parents=True, exist_ok=True)
+        (salvar_html / f'{pagina}.html').write_text(html, encoding='utf-8')
     doc = lxml.html.fromstring(html)
     try:
         registros = PAGINAS[pagina](doc)
@@ -878,6 +922,8 @@ def main() -> int:
                     help='só lê e confere as páginas, sem gravar nada (para testar)')
     ap.add_argument('--sem-excel', action='store_true',
                     help='não gera a planilha .xlsx (só o CSV consolidado)')
+    ap.add_argument('--salvar-html', type=Path, metavar='PASTA',
+                    help='guarda cada página baixada em PASTA/<PAGINA>.html (relida com --html)')
     args = ap.parse_args()
 
     controle = carregar_controle()
@@ -887,7 +933,7 @@ def main() -> int:
         if n and not args.html:
             time.sleep(PAUSA_ENTRE_PAGINAS_S)
         try:
-            registros = coletar(pagina, args.html)
+            registros = coletar(pagina, args.html, args.salvar_html)
         except Bloqueado as e:
             erros += args.paginas[n:]
             log(f'{pagina}: BLOQUEADO pelo site ({e}); as {len(args.paginas) - n} páginas restantes '
@@ -902,6 +948,13 @@ def main() -> int:
                                       for (g, d), q in resumo.items()))
         if not args.sem_gravar:
             mudancas += gravar(registros, controle, coletado_em)
+        if pagina == 'indicadores':
+            anteriores = indicador_dia_anterior(registros, controle)
+            if anteriores:
+                log(f'  indicadores: coluna "Ontem" = {dt.date.fromisoformat(anteriores[0]["data"]):%d/%m/%Y}, '
+                    f'que não tinha o indicador ({len(anteriores)} linhas)')
+                if not args.sem_gravar:
+                    mudancas += gravar(anteriores, controle, coletado_em)
 
     if args.sem_gravar:
         log(f'Teste concluído; {len(erros)} página(s) com erro')

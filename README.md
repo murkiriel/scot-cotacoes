@@ -76,12 +76,26 @@ python scot_cotacoes.py
 ```
 
 Além do CSV, gera `scot_cotacoes.xlsx`. Opções: `--paginas boi-gordo reposicao ...`,
-`--sem-excel`, `--html <pasta>` (lê páginas salvas em vez de baixar) e `--sem-gravar`.
+`--sem-excel`, `--html <pasta>` (lê páginas salvas em vez de baixar), `--salvar-html <pasta>`
+(guarda as páginas baixadas) e `--sem-gravar`.
 Para testar o leitor com as páginas de 22/10/2026 guardadas em `testes/html`:
 
 ```
 python scot_cotacoes.py --html testes/html --sem-gravar
 ```
+
+## Páginas guardadas
+
+O site só mostra o último dia, então cada coleta guarda o HTML baixado em dois lugares:
+
+- **Artifact da execução** (`html-<id>`, 90 dias), na página da execução em *Actions*. Se o
+  leitor quebrar, baixe o artifact do dia, corrija o leitor e releia com
+  `python scot_cotacoes.py --html <pasta do artifact>`.
+- **Wayback Machine**, quando há dado novo ou erro: cópia pública e permanente das páginas
+  (`web.archive.org/web/*/scotconsultoria.com.br/cotacoes/*`). Funciona sem configurar
+  nada; com os secrets `ARCHIVE_ORG_ACCESS_KEY` e `ARCHIVE_ORG_SECRET_KEY` (chaves em
+  [archive.org/account/s3.php](https://archive.org/account/s3.php)) usa a API
+  autenticada, de limite maior. Uma falha aqui não falha a coleta.
 
 ## Observações
 
@@ -89,5 +103,9 @@ python scot_cotacoes.py --html testes/html --sem-gravar
   **negociados** no dia (confere com o boletim da B3), por isso aqui ela se chama
   "Contratos negociados". Para os futuros completos da B3, veja
   [b3-futuros-agro](https://github.com/Murkiriel/b3-futuros-agro).
-- **Indicador do boi:** a Scot mostra a variação sem sinal (o sinal está na seta); aqui
-  ela é calculada como indicador do dia menos o do dia anterior.
+- **Indicador do boi:** a variação é calculada como indicador do dia menos o do dia
+  anterior e conferida com a da Scot (sem sinal até nov/2026, com sinal desde dez/2026).
+  Se a data anterior ficou sem o indicador (leitura falhou), ele é gravado a partir da
+  coluna "Ontem", com Origem = "Coleta própria (coluna Ontem)", sem Variação nem
+  Tendência. De 03/12 a 11/12/2026 o indicador não foi lido (o site mudou o formato da
+  variação) e não há como recuperar esses dias; 14/12 veio da coluna "Ontem".

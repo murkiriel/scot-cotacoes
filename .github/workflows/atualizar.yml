@@ -43,7 +43,18 @@ jobs:
           ARGUMENTOS: ${{ github.event.inputs.argumentos }}
         run: |
           # Páginas com erro não impedem a gravação das demais; o resultado é tratado no fim.
-          python scot_cotacoes.py $ARGUMENTOS || echo "codigo=$?" >> "$GITHUB_OUTPUT"
+          python scot_cotacoes.py --salvar-html html $ARGUMENTOS || echo "codigo=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Guardar o HTML baixado (90 dias)
+        # O site só mostra o último dia: se o leitor quebrar (como de 03/12 a 14/12/2026),
+        # as páginas guardadas aqui são relidas depois com --html, já com o leitor corrigido.
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: html-${{ github.run_id }}
+          path: html/
+          retention-days: 90
+          if-no-files-found: ignore
 
       - name: Gravar dados no repositório
         id: gravar
@@ -85,6 +96,34 @@ jobs:
               --target "$(git rev-parse HEAD)" --latest
             echo "Release $tag criado."
           fi
+
+      - name: Arquivar páginas no Wayback Machine
+        # Cópia pública e permanente das páginas, além do artifact de 90 dias. Só quando há
+        # dado novo ou erro, para não repetir capturas iguais. Falha aqui não falha a coleta.
+        # Com os secrets ARCHIVE_ORG_ACCESS_KEY e ARCHIVE_ORG_SECRET_KEY (chaves em
+        # https://archive.org/account/s3.php) usa a API autenticada, de limite maior;
+        # sem eles, o pedido anônimo.
+        if: steps.gravar.outputs.mudou == '1' || steps.coleta.outputs.codigo != ''
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          IA_ACCESS: ${{ secrets.ARCHIVE_ORG_ACCESS_KEY }}
+          IA_SECRET: ${{ secrets.ARCHIVE_ORG_SECRET_KEY }}
+        run: |
+          paginas="$(python -c 'import scot_cotacoes as s; print(" ".join(s.PAGINAS))')"
+          for p in $paginas; do
+            url="https://www.scotconsultoria.com.br/cotacoes/$p/"
+            if [ -n "$IA_ACCESS" ] && [ -n "$IA_SECRET" ]; then
+              resposta="$(curl -s -m 60 -X POST https://web.archive.org/save \
+                -H "Accept: application/json" -H "Authorization: LOW $IA_ACCESS:$IA_SECRET" \
+                --data-urlencode "url=$url" || true)"
+              echo "$p: $resposta"
+            else
+              codigo="$(curl -s -o /dev/null -w '%{http_code}' -m 120 "https://web.archive.org/save/$url" || true)"
+              echo "$p: HTTP $codigo"
+            fi
+            sleep 15  # limite de pedidos do Save Page Now
+          done
 
       - name: Avisar páginas com erro
         if: steps.coleta.outputs.codigo == '1'

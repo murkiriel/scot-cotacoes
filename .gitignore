@@ -2,3 +2,4 @@
 *.xlsx
 *.tmp
 __pycache__/
+html/
