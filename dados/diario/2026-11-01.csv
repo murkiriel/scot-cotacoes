@@ -1,0 +1,185 @@
+data,grupo,categoria,produto,uf,praca,indicador,unidade,valor,tendencia,coletado_em,origem
+2026-11-01,Leite,,Leite,SP,Avaré,Qualidade mínimo,R$/L,2.8,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Avaré,Qualidade máximo,R$/L,2.8,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Avaré,Padrão mínimo,R$/L,2.5,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Avaré,Padrão máximo,R$/L,2.75,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Avaré,Média qualidade,R$/L,2.8,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Avaré,Média qualidade,US$/L,0.494,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Avaré,Média padrão,R$/L,2.625,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Avaré,Média padrão,US$/L,0.463,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Campinas,Qualidade mínimo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Campinas,Qualidade máximo,R$/L,2.5,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Campinas,Padrão mínimo,R$/L,1.7,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Campinas,Padrão máximo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Campinas,Média qualidade,R$/L,2.45,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Campinas,Média qualidade,US$/L,0.433,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Campinas,Média padrão,R$/L,2.133,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Campinas,Média padrão,US$/L,0.377,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Mococa,Qualidade mínimo,R$/L,2.9,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Mococa,Qualidade máximo,R$/L,3.05,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Mococa,Padrão mínimo,R$/L,2.14,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Mococa,Padrão máximo,R$/L,3.05,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Mococa,Média qualidade,R$/L,2.975,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Mococa,Média qualidade,US$/L,0.525,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Mococa,Média padrão,R$/L,2.697,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Mococa,Média padrão,US$/L,0.476,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Sorocaba,Qualidade mínimo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Sorocaba,Qualidade máximo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Sorocaba,Padrão mínimo,R$/L,1.8,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Sorocaba,Padrão máximo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Sorocaba,Média qualidade,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Sorocaba,Média qualidade,US$/L,0.424,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Sorocaba,Média padrão,R$/L,2.164,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Sorocaba,Média padrão,US$/L,0.382,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Vale do Paraíba,Qualidade mínimo,R$/L,2.9,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Vale do Paraíba,Qualidade máximo,R$/L,2.935,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Vale do Paraíba,Padrão mínimo,R$/L,2.2,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Vale do Paraíba,Padrão máximo,R$/L,2.935,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Vale do Paraíba,Média qualidade,R$/L,2.918,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Vale do Paraíba,Média qualidade,US$/L,0.515,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Vale do Paraíba,Média padrão,R$/L,2.541,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Vale do Paraíba,Média padrão,US$/L,0.449,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Oeste Paulista,Qualidade mínimo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Oeste Paulista,Qualidade máximo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Oeste Paulista,Padrão mínimo,R$/L,2.0,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Oeste Paulista,Padrão máximo,R$/L,2.35,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Oeste Paulista,Média qualidade,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Oeste Paulista,Média qualidade,US$/L,0.424,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Oeste Paulista,Média padrão,R$/L,2.183,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Oeste Paulista,Média padrão,US$/L,0.385,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,São Carlos,Qualidade mínimo,R$/L,2.35,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,São Carlos,Qualidade máximo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,São Carlos,Padrão mínimo,R$/L,1.9,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,São Carlos,Padrão máximo,R$/L,2.35,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,São Carlos,Média qualidade,R$/L,2.375,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,São Carlos,Média qualidade,US$/L,0.419,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,São Carlos,Média padrão,R$/L,2.183,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,São Carlos,Média padrão,US$/L,0.385,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Alta Mogiana,Qualidade mínimo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Alta Mogiana,Qualidade máximo,R$/L,2.82,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Alta Mogiana,Padrão mínimo,R$/L,1.7,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Alta Mogiana,Padrão máximo,R$/L,2.82,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Alta Mogiana,Média qualidade,R$/L,2.61,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Alta Mogiana,Média qualidade,US$/L,0.461,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Alta Mogiana,Média padrão,R$/L,2.318,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,Alta Mogiana,Média padrão,US$/L,0.409,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,São J. Rio Preto,Padrão mínimo,R$/L,1.8,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,São J. Rio Preto,Padrão máximo,R$/L,2.6,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,São J. Rio Preto,Média padrão,R$/L,2.343,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SP,São J. Rio Preto,Média padrão,US$/L,0.414,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Sul de Minas,Qualidade mínimo,R$/L,2.6,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Sul de Minas,Qualidade máximo,R$/L,3.291,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Sul de Minas,Padrão mínimo,R$/L,1.8,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Sul de Minas,Padrão máximo,R$/L,3.291,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Sul de Minas,Média qualidade,R$/L,2.828,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Sul de Minas,Média qualidade,US$/L,0.499,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Sul de Minas,Média padrão,R$/L,2.401,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Sul de Minas,Média padrão,US$/L,0.424,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Gov. Valadares,Padrão mínimo,R$/L,1.7,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Gov. Valadares,Padrão máximo,R$/L,2.5,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Gov. Valadares,Média padrão,R$/L,2.25,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Gov. Valadares,Média padrão,US$/L,0.397,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Belo Horizonte,Padrão mínimo,R$/L,1.8,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Belo Horizonte,Padrão máximo,R$/L,3.04,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Belo Horizonte,Média padrão,R$/L,2.589,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Belo Horizonte,Média padrão,US$/L,0.457,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Montes Claros,Padrão mínimo,R$/L,1.75,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Montes Claros,Padrão máximo,R$/L,2.7,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Montes Claros,Média padrão,R$/L,2.218,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Montes Claros,Média padrão,US$/L,0.392,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Triângulo Mineiro,Padrão mínimo,R$/L,1.7,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Triângulo Mineiro,Padrão máximo,R$/L,3.291,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Triângulo Mineiro,Média padrão,R$/L,2.444,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MG,Triângulo Mineiro,Média padrão,US$/L,0.431,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RJ,Rio de Janeiro,Qualidade mínimo,R$/L,2.93,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RJ,Rio de Janeiro,Qualidade máximo,R$/L,2.93,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RJ,Rio de Janeiro,Padrão mínimo,R$/L,1.75,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RJ,Rio de Janeiro,Padrão máximo,R$/L,2.93,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RJ,Rio de Janeiro,Média qualidade,R$/L,2.93,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RJ,Rio de Janeiro,Média qualidade,US$/L,0.517,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RJ,Rio de Janeiro,Média padrão,R$/L,2.522,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RJ,Rio de Janeiro,Média padrão,US$/L,0.445,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,ES,Espírito Santo,Padrão mínimo,R$/L,1.8,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,ES,Espírito Santo,Padrão máximo,R$/L,2.67,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,ES,Espírito Santo,Média padrão,R$/L,2.178,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,ES,Espírito Santo,Média padrão,US$/L,0.384,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,GO,Goiânia,Padrão mínimo,R$/L,1.95,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,GO,Goiânia,Padrão máximo,R$/L,2.88,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,GO,Goiânia,Média padrão,R$/L,2.488,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,GO,Goiânia,Média padrão,US$/L,0.439,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,GO,Rio Verde,Padrão mínimo,R$/L,1.95,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,GO,Rio Verde,Padrão máximo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,GO,Rio Verde,Média padrão,R$/L,2.267,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,GO,Rio Verde,Média padrão,US$/L,0.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,GO,Catalão,Padrão mínimo,R$/L,1.8,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,GO,Catalão,Padrão máximo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,GO,Catalão,Média padrão,R$/L,2.15,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,GO,Catalão,Média padrão,US$/L,0.38,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MS,Campo Grande,Padrão mínimo,R$/L,1.85,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MS,Campo Grande,Padrão máximo,R$/L,2.73,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MS,Campo Grande,Média padrão,R$/L,2.254,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MS,Campo Grande,Média padrão,US$/L,0.398,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MT,Mato Grosso,Padrão mínimo,R$/L,1.9,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MT,Mato Grosso,Padrão máximo,R$/L,2.974,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MT,Mato Grosso,Média padrão,R$/L,2.3,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MT,Mato Grosso,Média padrão,US$/L,0.406,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RO,Rondônia,Padrão mínimo,R$/L,1.66,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RO,Rondônia,Padrão máximo,R$/L,2.78,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RO,Rondônia,Média padrão,R$/L,2.02,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RO,Rondônia,Média padrão,US$/L,0.357,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PA,Pará,Padrão mínimo,R$/L,1.75,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PA,Pará,Padrão máximo,R$/L,2.15,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PA,Pará,Média padrão,R$/L,2.014,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PA,Pará,Média padrão,US$/L,0.356,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,TO,Tocantins,Padrão mínimo,R$/L,1.86,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,TO,Tocantins,Padrão máximo,R$/L,2.3,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,TO,Tocantins,Média padrão,R$/L,2.084,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,TO,Tocantins,Média padrão,US$/L,0.368,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PR,Maringá,Qualidade mínimo,R$/L,2.75,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PR,Maringá,Qualidade máximo,R$/L,3.0,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PR,Maringá,Padrão mínimo,R$/L,1.9,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PR,Maringá,Padrão máximo,R$/L,3.0,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PR,Maringá,Média qualidade,R$/L,2.875,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PR,Maringá,Média qualidade,US$/L,0.508,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PR,Maringá,Média padrão,R$/L,2.595,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PR,Maringá,Média padrão,US$/L,0.458,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PR,Castro,Padrão mínimo,R$/L,1.62,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PR,Castro,Padrão máximo,R$/L,2.95,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PR,Castro,Média padrão,R$/L,2.551,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PR,Castro,Média padrão,US$/L,0.45,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SC,Santa Catarina,Padrão mínimo,R$/L,1.7,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SC,Santa Catarina,Padrão máximo,R$/L,3.053,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SC,Santa Catarina,Média padrão,R$/L,2.458,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,SC,Santa Catarina,Média padrão,US$/L,0.434,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RS,Porto Alegre,Qualidade mínimo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RS,Porto Alegre,Qualidade máximo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RS,Porto Alegre,Padrão mínimo,R$/L,1.9,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RS,Porto Alegre,Padrão máximo,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RS,Porto Alegre,Média qualidade,R$/L,2.4,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RS,Porto Alegre,Média qualidade,US$/L,0.424,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RS,Porto Alegre,Média padrão,R$/L,2.227,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,RS,Porto Alegre,Média padrão,US$/L,0.393,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,BA,Feira de Santana,Padrão mínimo,R$/L,1.9,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,BA,Feira de Santana,Padrão máximo,R$/L,3.5,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,BA,Feira de Santana,Média padrão,R$/L,2.555,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,BA,Feira de Santana,Média padrão,US$/L,0.451,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,BA,Itabuna,Padrão mínimo,R$/L,1.8,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,BA,Itabuna,Padrão máximo,R$/L,3.1,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,BA,Itabuna,Média padrão,R$/L,2.495,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,BA,Itabuna,Média padrão,US$/L,0.44,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PE,Pernambuco,Padrão mínimo,R$/L,2.0,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PE,Pernambuco,Padrão máximo,R$/L,2.9,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PE,Pernambuco,Média padrão,R$/L,2.38,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,PE,Pernambuco,Média padrão,US$/L,0.42,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,CE,Ceará,Padrão mínimo,R$/L,2.15,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,CE,Ceará,Padrão máximo,R$/L,2.55,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,CE,Ceará,Média padrão,R$/L,2.386,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,CE,Ceará,Média padrão,US$/L,0.421,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,AL,Alagoas,Padrão mínimo,R$/L,2.0,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,AL,Alagoas,Padrão máximo,R$/L,2.65,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,AL,Alagoas,Média padrão,R$/L,2.311,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,AL,Alagoas,Média padrão,US$/L,0.408,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MA,Maranhão,Padrão mínimo,R$/L,1.95,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MA,Maranhão,Padrão máximo,R$/L,2.7,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MA,Maranhão,Média padrão,R$/L,2.195,,2026-12-16T17:27:47-03:00,Coleta própria
+2026-11-01,Leite,,Leite,MA,Maranhão,Média padrão,US$/L,0.388,,2026-12-16T17:27:47-03:00,Coleta própria
