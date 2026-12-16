@@ -391,10 +391,15 @@ def pagina_indicadores(doc) -> list[dict]:
         registros.append(_registro(data, 'Indicador do boi gordo', 'Indicador', atual, unidade,
                                    produto='Boi gordo', uf=_uf(praca), praca=praca, tendencia=tendencia))
         if anterior is not None:
-            # A Scot mostra a variação sem sinal (o sinal está na seta); calcula hoje - ontem.
+            # Até nov/2026 a Scot mostrava a variação sem sinal (o sinal só na seta); desde
+            # dez/2026 mostra com sinal ("-2,06", "+1,05"). Calcula hoje - ontem e confere
+            # com o sinal quando houver.
             diferenca = round(atual - anterior, 2)
-            _exigir(variacao is None or abs(abs(diferenca) - variacao) < 0.015,
-                    f'{praca}: variação {variacao} não confere com hoje - ontem')
+            if variacao is not None:
+                com_sinal = celulas[3].strip().startswith(('+', '-'))
+                esperado = diferenca if com_sinal else abs(diferenca)
+                _exigir(abs(esperado - variacao) < 0.015,
+                        f'{praca}: variação {variacao} não confere com hoje - ontem')
             registros.append(_registro(data, 'Indicador do boi gordo', 'Variação', diferenca, unidade,
                                        produto='Boi gordo', uf=_uf(praca), praca=praca,
                                        tendencia=tendencia))
@@ -574,7 +579,8 @@ def pagina_leite(doc) -> list[dict]:
         if len(trs) != 1:
             continue
         celulas = [_texto(c) for c in _celulas(trs[0])]
-        if len(celulas) != 9 or not re.match(r'^\d+,\d{3}$', celulas[1]):
+        # Região sem levantamento de qualidade: "-" (desde dez/2026; antes era 0,000).
+        if len(celulas) != 9 or not re.match(r'^(\d+,\d{3}|-)$', celulas[1]):
             continue
         linha_uf = tabela.getparent().getparent()
         uf = _texto(_celulas(linha_uf)[0]) if linha_uf is not None and linha_uf.tag == 'tr' else ''
