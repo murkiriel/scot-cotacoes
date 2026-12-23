@@ -1,0 +1,37 @@
+data,grupo,categoria,produto,uf,praca,indicador,unidade,valor,tendencia,coletado_em,origem
+2026-12-21,Mercado futuro do boi,Dez/26,Boi gordo (B3),,,Ajuste anterior,R$/@,394.75,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Dez/26,Boi gordo (B3),,,Ajuste,R$/@,395.7,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Dez/26,Boi gordo (B3),,,Contratos negociados,contratos,1207.0,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Dez/26,Boi gordo (B3),,,Variação,R$/@,0.95,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Dez/26,Boi gordo (B3),,,Câmbio,R$/US$,5.55,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Dez/26,Boi gordo (B3),,,US$ à vista,US$/@,71.3,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Jan/27,Boi gordo (B3),,,Ajuste anterior,R$/@,405.9,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Jan/27,Boi gordo (B3),,,Ajuste,R$/@,405.75,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Jan/27,Boi gordo (B3),,,Contratos negociados,contratos,1403.0,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Jan/27,Boi gordo (B3),,,Variação,R$/@,-0.15,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Jan/27,Boi gordo (B3),,,Câmbio,R$/US$,5.68,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Jan/27,Boi gordo (B3),,,US$ à vista,US$/@,71.49,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Fev/27,Boi gordo (B3),,,Ajuste anterior,R$/@,408.2,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Fev/27,Boi gordo (B3),,,Ajuste,R$/@,407.95,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Fev/27,Boi gordo (B3),,,Contratos negociados,contratos,430.0,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Fev/27,Boi gordo (B3),,,Variação,R$/@,-0.25,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Fev/27,Boi gordo (B3),,,Câmbio,R$/US$,5.67,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Fev/27,Boi gordo (B3),,,US$ à vista,US$/@,71.93,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Mar/27,Boi gordo (B3),,,Ajuste anterior,R$/@,408.45,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Mar/27,Boi gordo (B3),,,Ajuste,R$/@,408.2,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Mar/27,Boi gordo (B3),,,Contratos negociados,contratos,428.0,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Mar/27,Boi gordo (B3),,,Variação,R$/@,-0.25,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Mar/27,Boi gordo (B3),,,Câmbio,R$/US$,5.71,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Mar/27,Boi gordo (B3),,,US$ à vista,US$/@,71.54,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Abr/27,Boi gordo (B3),,,Ajuste anterior,R$/@,405.25,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Abr/27,Boi gordo (B3),,,Ajuste,R$/@,405.2,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Abr/27,Boi gordo (B3),,,Contratos negociados,contratos,139.0,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Abr/27,Boi gordo (B3),,,Variação,R$/@,-0.05,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Abr/27,Boi gordo (B3),,,Câmbio,R$/US$,5.73,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Abr/27,Boi gordo (B3),,,US$ à vista,US$/@,70.67,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Mai/27,Boi gordo (B3),,,Ajuste anterior,R$/@,401.85,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Mai/27,Boi gordo (B3),,,Ajuste,R$/@,401.2,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Mai/27,Boi gordo (B3),,,Contratos negociados,contratos,100.0,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Mai/27,Boi gordo (B3),,,Variação,R$/@,-0.65,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Mai/27,Boi gordo (B3),,,Câmbio,R$/US$,5.77,,2026-12-23T14:25:38-03:00,Coleta própria
+2026-12-21,Mercado futuro do boi,Mai/27,Boi gordo (B3),,,US$ à vista,US$/@,69.53,,2026-12-23T14:25:38-03:00,Coleta própria
